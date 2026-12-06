@@ -2,7 +2,35 @@
 
 #--- chỉ sưa tầm cho mục đích cá nhân, học tập, không sử dụng mục đích khác ---
 
-# --- Nhóm Thiết yếu ---
+# --- Nhóm VTV ---
+
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/tJ7mmHXk/vtv1hd.webp",VTV1
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv1/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/kGDhhdnh/vtv2hd.webp",VTV2
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv2/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/yxWrrzVG/vtv3hd.webp",VTV3
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv3/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/NFLPPwsh/vtv4hd.webp",VTV4 
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv4/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/hvh33qSH/vtv5hd.webp",VTV5
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.imgur.com/mIUWkDx.png",VTV5 Tây Nam Bộ
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/nr5SywzR/vtv5hdtn.webp",VTV5 Tây Nguyên
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv5tnb/master.m3u8
+#EXTINF:-1 tvg-id="vtv6hd" group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/ZRQ1mqsG/vtv6hd.webp",VTV6
+https://vtvgolivepre-vtv02.vtvdigital.vn/hls/vtv/live/vtv6__vtv720p-h264/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/2SfN3VkM/vtv7hd.webp",VTV7
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv7/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/T3Xvhpdz/vtv8hd.webp",VTV8
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv8/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/P5knNPX0/vtv9hd.webp",VTV9
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv9/master.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/nhtfMCF6/vtv10.webp",VTV10
+https://vtvgolive-sctvdrm.vtvdigital.vn/manifest/vtv6/master.m3u8
+#EXTINF:-1 tvg-id="vietnamtoday" group-title="Truyền Hình" tvg-logo="https://i.postimg.cc/nL0yd24Z/vietnamtoday.png",VietNam Today
+https://vips-livecdn.fptplay.net/live/media/vietnamtoday/live-hls-avc/index.m3u8
+
 
 #EXTINF:-1 tvg-id="antvhd" tvg-group-logo="" group-title="Thiết yếu" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/ThietYeu/AnNinhTv.png",ANTV HD
 #https://vips-livecdn.fptplay.net/live/media/antv/live-hls-avc/antv-avc1_4000000=10000-mp4a_140800_vie=20000.m3u8
@@ -12,110 +40,14 @@ https://livesct.vtvprime.vn/Live_DASHDRM1/ANNINHTV/manifest.mpd
 #https://vips-livecdn.fptplay.net/live/media/quocphongvn/live-hls-avc/quocphongvn-avc1_1499968=10002-mp4a_140800_vie=20000.m3u8
 https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/QPTV/manifest.mpd
 
-# --- Nhóm VTV ---
 
-#EXTINF:-1 tvg-id="vtv1hd" group-title="VTV" tvg-logo="https://r2.epg.io.vn/2026-09-17/1.png", VTV1
-#https://vips-livecdn.fptplay.net/live/media/vtv1/live247-hls-avc/vtv1-avc1_5600000=10000-mp4a_131600=20000.m3u8
-#https://livevlisctcdnw.seenow.vn/livesnv2/VTV1_HD/manifest.mpd
-https://livesct.vtvprime.vn/Live_DASHDRM1/VTV1_HD/manifest.mpd
+#EXTINF:-1 tvg-id="antvhd" tvg-group-logo="" group-title="Thiết yếu" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/ThietYeu/AnNinhTv.png",ANTV HD
+#https://vips-livecdn.fptplay.net/live/media/antv/live-hls-avc/antv-avc1_4000000=10000-mp4a_140800_vie=20000.m3u8
+https://livesct.vtvprime.vn/Live_DASHDRM1/ANNINHTV/manifest.mpd
 
-#EXTINF:-1 tvg-id="VTV2" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV2.png",VTV2
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livesct.vtvprime.vn/livesnv2/VTV2_HD/manifest.mpd
-#https://livesct.vtvprime.vn/Live_DASHDRM1/VTV2_HD/manifest.mpd
-
-#EXTINF:-1 tvg-id="VTV3" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV3.png",VTV3
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/livesnv2/VTV3_HD/manifest.mpd
-#https://livebytatm.vtvprime.vn/live/data8/VTV3_HD/Live_DASHDRM/VTV3_HD.mpd
-#key:d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
-
-#EXTINF:-1 tvg-id="VTV4" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV4.png",VTV4
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/livesnv2/VTV4_HD/manifest.mpd
-#https://livesct.vtvprime.vn/Live_DASHDRM1/VTV4_HD/manifest.mpd
-#key:a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-
-#EXTINF:-1 tvg-id="VTV5" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV5.png",VTV5
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/livesnv2/VTV5_HD/manifest.mpd
-
-#EXTINF:-1 tvg-id="VTVTNB" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV5%20Tây%20Nam%20Bộ.png",VTV5 TNB
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6e3b28cfcb3b4eb8b993c67e93ff9b43:a320388a40b54ff788c846043c50083f
-https://livesct.vtvprime.vn/Live_DASHDRM1/VTV5_TNB/manifest.mpd
-
-#EXTINF:-1 tvg-id="VTVTNB" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV5%20Tây%20Nguyên.png",VTV5 TN
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ea293eba54ad4ca0b028576afcee88c2:18ac6a360d0e48979d4b6c612f04b31f
-https://livesct.vtvprime.vn/Live_DASHDRM1/VTV5_TN/manifest.mpd
-
-#EXTINF:-1 tvg-id="VTV8" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV6.png",VTV6
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a4e587cdfcc84d96a772680490c31f25:2f95f8bdfb754cf1a2566b0b0c76cc86
-https://livevliatmcdw.seenow.vn/live/data8/VTV6/Live_DASHDRM/VTV6.mpd
-
-#EXTINF:-1 tvg-id="VTV7" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV7.png",VTV7
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
-https://livezenatm.vtvprime.vn/live/data8/VTV7_HD/Live_DASHDRM/VTV7_HD.mpd
-
-#EXTINF:-1 tvg-id="VTV8" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV8.png",VTV8
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=73a685e226374dc7b756a12c270744b5:95504c377fb04cab81ba5e955f4ae189
-https://livevlisctcdnw.seenow.vn/livesnv2/VTV8_HD/manifest.mpd
-#https://livesct.vtvprime.vn/Live_DASHDRM1/VTV8_HD/manifest.mpd
-
-#EXTINF:-1 tvg-id="VTV9" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV9.png",VTV9
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
-https://livevlisctcdnw.seenow.vn/livesnv2/VTV9_HD/manifest.mpd
-#https://livesct.vtvprime.vn/livesnv2/VTV9_HD/manifest.mpd
-#https://livezenatm.vtvprime.vn/live/data8/VTV9_HD/Live_DASHDRM/VTV9_HD.mpd
-#key:d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
-
-#EXTINF:-1 tvg-id="VTVCT" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTV/VTV Cần Thơ.png",VTV 10
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livesct.vtvprime.vn/livesnv2/VTV6_HD/manifest.mpd
-https://livezenatm.vtvprime.vn/live/data8/VTV6_HD/Live_DASHDRM/VTV6_HD.mpd
-#key:d8099c6c4ebc4ab88ce6f694f912e26d:ec57977de110995b8fc5d42e4ffdbcc9
-
-#EXTINF:-1 tvg-id="VTVTNB" group-title="VTV" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/ThietYeu/VietnamToday.png",VietNam Today
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=dash
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a7c942778e874d43be92b8d0a0cd11b4:6d54358306571658ffdb952c6560688b
-https://livevlisctcdnw.seenow.vn/livesnv2/VIETNAMTODAY/manifest.mpd
-#https://liveh12.vtvprime.vn/hls/VIETNAMTODAY/index.m3u8
-
-# --- Nhóm HTV/HTVC ---
+#EXTINF:-1 tvg-id="qpvnhd" group-title="Thiết yếu" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/ThietYeu/QuocPhongVn.png",QPVN HD
+#https://vips-livecdn.fptplay.net/live/media/quocphongvn/live-hls-avc/quocphongvn-avc1_1499968=10002-mp4a_140800_vie=20000.m3u8
+https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/QPTV/manifest.mpd
 
 #EXTINF:-1 tvg-id="htv1" tvg-group-logo="https://bom.so/uJvwTF" group-title="HTV/HTVC" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/HTV/HTV1.png",HTV1 HD
 #https://vips-livecdn.fptplay.net/live/media/htv1/live-hls-avc/htv1-avc1_4000000=10000-mp4a_131600=20000.m3u8
@@ -507,22 +439,16 @@ https://liveatmvng.vtvprime.vn/live/data8/SCTVPHIM/Live_DASHDRM/SCTVPHIM.mpd
 
 # --- Nhóm THVL ---
 
-#EXTINF:-1 tvg-id="vinhlong1hd" group-title="THVL" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/DiaPhuong/THVL1_VinhLong.png",THVL1 HD - Vĩnh Long 1
-https://vips-livecdn.fptplay.net/live/media/vinhlong1/live247-hls-avc/vinhlong1-avc1_400000=10004-mp4a_140800_vie=20000.m3u8
-
-#EXTINF:-1 tvg-id="vinhlong2hd" group-title="THVL" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/DiaPhuong/THVL2_VinhLong.png" ,THVL2 HD - Vĩnh Long 2
-https://vips-livecdn.fptplay.net/live/media/vinhlong2/live247-hls-avc/vinhlong2-avc1_400000=10004-mp4a_140800_vie=20000.m3u8
-
-#EXTINF:-1 tvg-id="vinhlong3hd" group-title="THVL" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/DiaPhuong/THVL3_VinhLong.png" ,THVL3 HD - Vĩnh Long 3
-https://vips-livecdn.fptplay.net/live/media/vinhlong3/live247-hls-avc/vinhlong3-avc1_400000=10004-mp4a_140800_vie=20000.m3u8
-
-#EXTINF:-1 tvg-id="vinhlong4hd" group-title="THVL" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/DiaPhuong/THVL4_VinhLong.png",THVL4 HD - Vĩnh Long 4
-#https://vips-livecdn.fptplay.net/live/media/vinhlong4/live247-hls-avc/vinhlong4-avc1_400000=10004-mp4a_140800_vie=20000.m3u8
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="https://i.postimg.cc/nhYbmpM0/thvl1hd.png",Vĩnh Long 1
+https://freem3u.xyz/api/live/play.m3u8?vid=25
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="https://i.postimg.cc/VNfyBpbt/thvl2hd.png",Vĩnh Long 2
+https://freem3u.xyz/api/live/play.m3u8?vid=26
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="https://i.postimg.cc/jjxVQmJP/thvl3hd.png",Vĩnh Long 3
+https://freem3u.xyz/api/live/play.m3u8?vid=219
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="https://i.postimg.cc/FKrtg8Jc/thvl4hd.png",Vĩnh Long 4
 https://freem3u.xyz/api/live/play.m3u8?vid=220
-
-#EXTINF:-1 tvg-id="vinhlong5hd" group-title="THVL" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/DiaPhuong/THVL5_VinhLong.png", THVL5 HD - Báo và PTTH Vĩnh Long
-#https://live.fptplay53.net/epzsd1/vinhlong5_vhls.smil/chunklist.m3u8
-https://freem3u.xyz/api/live/play.m3u8?vid=91
+logo="http://static3.thvli.vn/assets/thumbnail/2025/08/28/gb1vfh5n_buttonchanels_thvl_2025_sua-1.png",Vĩnh Long 5
+https://dethich.pw/thvl5/index.m3u8
 
 # --- Nhóm Trong nước ---
 
