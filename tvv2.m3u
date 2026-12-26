@@ -39,56 +39,35 @@ https://livesct.vtvprime.vn/Live_DASHDRM1/ANNINHTV/manifest.mpd
 #EXTINF:-1 tvg-id="qpvnhd" group-title="Thiết yếu" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/ThietYeu/QuocPhongVn.png",QPVN HD
 #https://vips-livecdn.fptplay.net/live/media/quocphongvn/live-hls-avc/quocphongvn-avc1_1499968=10002-mp4a_140800_vie=20000.m3u8
 # --- Nhóm HTV ---
-https://livevlisctcdnw.seenow.vn/Live_DASHDRM1/QPTV/manifest.mpd
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htv1.png" group-title="HTV",HTV1
-https://1011154949.vnns.net/CDN-FPT/HTV1-SD-ABR/HTV-ABR/HTV1-SD-720p/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htv2.png" group-title="HTV",HTV2
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv2&ext=.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htv3.png" group-title="HTV",HTV3
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv3&ext=.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htv4.png" group-title="HTV",HTV4
-https://1011154949.vnns.net/CDN-FPT/HTV4-SD-ABR/playlist.m3u8?XSignKey=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJuYW1lIjoiWC1EUk0iLCJqdGkiOiJlZGZhOTlmNC0xNzZhLTRkZTYtYWUxNC0zMTU2MDE2NjE2Y2UiLCJleHRyYURhdGEiOiJUaGlzIGlzIGFkZGl0aW9uYWwgZGF0YSB0byBpbmNyZWFzZSB0aGUgcGF5bG9hZCBzaXplLiIsImV4cCI6MTc5NDkxMTM1NiwiaXNzIjoiaHR2Yy5jb20udm4iLCJhdWQiOiJodHZjLmNvbS52biJ9.LSBvXeL_MRz9rjvaABoVXIEtgxJfiT_e55k-4usxOlM
-#EXTINF:-1 tvg-id="htv5" group-title="HTV" tvg-logo="https://dvtshophcm.com/iptv/logo/htv5_b_channel.png", HTV5 - B Channel
-https://1011154949.vnns.net/CDN-FPT/HTV5-HD-ABR/HTV-ABR/HTV5-HD-1080p/chunks.m3u8
-#EXTINF:-1 tvg-id="HTV7" tvg-logo="https://dvtshophcm.com/iptv/logo/htv7.png" group-title="HTV",HTV7
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv7&ext=.m3u8
-#EXTINF:-1 tvg-id="HTV9" tvg-logo="https://dvtshophcm.com/iptv/logo/htv9.png" group-title="HTV",HTV9
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b4db62fb5424a6eb2908842a8292775:e37c493320374e4aa42679bffb85c742
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htv9&ext=.m3u8
-#EXTINF:-1 tvg-id="HTV The Thao" tvg-logo="https://dvtshophcm.com/iptv/logo/htv_the_thao.png" group-title="HTV",HTV Thể Thao
-https://livecdn-vthcm-bp.vieon.vn/e3916d5ebab6588499ae61e7accd0f72/1798084501000/livetv/group-05/d3d81ce359479433b1ccf8d14c1d6578/tracks-v1/index.fmp4.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_du_lich_va_cuoc_song.png" group-title="HTV",HTVC Du Lịch và Cuộc Sống
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-du-lich&ext=.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_gia_dinh.png" group-title="HTV",HTVC Gia Đình
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-gia-dinh&ext=.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_phim.png" group-title="HTV",HTVC Phim
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-phim&ext=.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_phu_nu.png" group-title="HTV",HTVC Phụ Nữ
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-phu-nu&ext=.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_plus.png" group-title="HTV",HTVC Plus
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-plus&ext=.m3u8
-#EXTINF:-1 tvg-logo="https://dvtshophcm.com/iptv/logo/htvc_thuan_viet.png" group-title="HTV",HTVC Thuần Việt
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/dfGZxST/cchtv1.webp" tvg-id="22b8cd8d92ab071051b41b2c09a65736",HTV1
+https://dethich.pw/htv1/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.imgur.com/Yc3cmAi.png",HTV2
+https://dethich.pw/htv2/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/8rWVRBf/cchtv3.webp" tvg-id="f73a137acaaf6d8b228e644912b812bb",HTV3
+https://dethich.pw/htv3/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/cw0Jym1/cchtvkey.webp" tvg-id="6dcfc8a79c8341d5a4c5bf672928fba4",HTV4
+https://dethich.pw/htv4/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/bX1LD0H/cchtv7.webp" tvg-id="1b155d629006898bfada5abdad9adb45",HTV7
+https://dethich.pw/htv7/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/j6BCF0M/cchtv9.webp" tvg-id="a5912ec47c1aef3975515bede476bbcf",HTV9
+https://dethich.pw/htv9/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/R6myMTc/cchtvthethao.webp" tvg-id="cecd99d151bcb92a3866024f08c07b9f",HTV Thể Thao
+https://dethich.pw/htvthethao/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/Z1Dhx8X/cchtvccanhac.webp" tvg-id="4009e0a06b8eba5abf6be992510a7eac",HTVC Ca Nhạc
+https://freem3u.xyz/api/live/play.m3u8?vid=14
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/25yJ9rv/cchtvcdulich.webp" tvg-id="ef5e2ae9aacf989d46128376630a73d0",HTVC Du Lịch và Cuộc Sống
+https://livebytatm.vtvprime.vn/live/data8/HTVCDLCS/Live_DASHDRM/HTVCDLCS.mpd
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/xgtfrnk/cchtvcgiadinh.webp" tvg-id="aef2a410c83827f38f23b43163e41c0d",HTVC Gia Đình
+https://dethich.pw/htvcgiadinh/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/YB72fKd/cchtvcphim.webp" tvg-id="61894f47d320186ea79a37150dcf370d",HTVC Phim
+https://dethich.pw/htvcphim/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/d6ZbQc7/cchtvcphunu.webp" tvg-id="bfba9bb09043b9a567c4f8ef59bca7dc",HTVC Phụ Nữ
+https://dethich.pw/htvcphunu/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/Z6Hf06M/cchtvcthuanviet.webp" tvg-id="58b9fe39a6a2666a07b921bdd83a2ba4",HTVC Thuần Việt
+https://livebytsct.vtvprime.vn/mean/HTVC_THUAN_VIET_HD/manifest.mpd
+#EXTINF:-1 group-title="Truyền Hình" tvg-logo="https://i.ibb.co/vhLGXcK/cchtvcplus.webp" tvg-id="fd51b6c6836ec943e7ad21f0036f879e",HTVC Plus
+https://freem3u.xyz/api/live/play.m3u8?vid=132
+
 # --- Nhóm VTVcab ---
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=htvc-thuan-viet&ext=.m3u8
 #EXTINF:-1 tvg-id="onsports" group-title="VTVcab" tvg-logo="https://raw.githubusercontent.com/PhatBee/phatbeetv/refs/heads/main/logo/VTVCab/OnSports.png",ON Sports HD
@@ -365,26 +344,16 @@ https://liveatmvng.vtvprime.vn/live/data8/SCTV22/Live_DASHDRM/SCTV22.mpd
 #KODIPROP:inputstream.adaptive.license_key=9121ebe293bc46cd89e5d83a78c1a53c:9285615a491a424fb025f9e8d571bcd5
 #https://liveh12.vtvprime.vn/hls/SCTVPHIM/03.m3u8
 # --- Nhóm THVL ---
-https://liveatmvng.vtvprime.vn/live/data8/SCTVPHIM/Live_DASHDRM/SCTVPHIM.mpd
-#EXTINF:-1 tvg-id="THVL1" group-title="Vĩnh Long" tvg-logo="https://dvtshophcm.com/iptv/logo/thvl1.png",Vĩnh Long 1
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=thvl1&ext=.m3u8
-#EXTINF:-1 tvg-id="THVL2" group-title="Vĩnh Long" tvg-logo="https://dvtshophcm.com/iptv/logo/thvl2.png",Vĩnh Long 2
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=thvl2&ext=.m3u8
-#EXTINF:-1 tvg-id="THVL3" group-title="Vĩnh Long" tvg-logo="https://dvtshophcm.com/iptv/logo/thvl3.png",Vĩnh Long 3
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=thvl3&ext=.m3u8
-#EXTINF:-1 tvg-id="THVL4" group-title="Vĩnh Long" tvg-logo="https://dvtshophcm.com/iptv/logo/thvl4.png",Vĩnh Long 4
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
-https://dvtshophcm.com/iptv/tvplus/play.php?ch=thvl4&ext=.m3u8
-#EXTINF:-1 tvg-id="THVL5" group-title="Vĩnh Long" tvg-logo="https://dvtshophcm.com/iptv/logo/thvl5.png",Vĩnh Long 5
-#KODIPROP:inputstream.adaptive.manifest_type=hls
-#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="https://i.imgur.com/pTVybK6.png",Vĩnh Long 1
+https://dethich.pw/thvl1/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="https://i.imgur.com/MsHdGNZ.png",Vĩnh Long 2
+https://dethich.pw/thvl2/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="https://i.imgur.com/44c1Yoz.png",Vĩnh Long 3
+https://dethich.pw/thvl3/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="https://i.imgur.com/JWDsJxB.png",Vĩnh Long 4
+https://dethich.pw/thvl4/index.m3u8
+#EXTINF:-1 group-title="Truyền Hình"tvg-logo="http://static3.thvli.vn/assets/thumbnail/2025/08/28/gb1vfh5n_buttonchanels_thvl_2025_sua-1.png",Vĩnh Long 5
+https://dethich.pw/thvl5/index.m3u8
 # --- NHÓM ĐỊA PHƯƠNG ---
 https://dvtshophcm.com/iptv/tvplus/play.php?ch=thvl5&ext=.m3u8
 #EXTINF:-1 group-title="Địa Phương" tvg-logo="https://freem3u.xyz/static/images/diaphuong/caicach/cantho1_new.png",Cần Thơ 1
